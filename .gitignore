@@ -1,0 +1,63 @@
+# Build output (make build → bin/go-agents; accidental cwd binary too)
+/bin/
+/go-agents
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go
+*.coverprofile
+coverage.out
+coverage.html
+coverage.txt
+profile.cov
+cpu.prof
+mem.prof
+*.pprof
+vendor/
+
+# Dependency / module noise (keep go.mod + go.sum tracked when present)
+go.work
+go.work.sum
+
+# Env and secrets (agent configs live under ~/.local/share/go-agents, not the repo)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+credentials.json
+secrets/
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.history/
+
+# OS junk
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+
+# Debug / local scratch
+debug
+__debug_bin*
+tmp/
+tmp.*
+*.log
+*.tmp
